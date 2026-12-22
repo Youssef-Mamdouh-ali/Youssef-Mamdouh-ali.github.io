@@ -1,0 +1,60 @@
+// All page content lives here. Edit this file to update the site.
+const data = {
+  summary: "Computer Science student building mobile apps with Flutter and Dart. I use BLoC/Cubit, Clean Architecture, MVVM, Firebase and REST APIs to write code that is easy to maintain and grow.",
+
+  // image: optional screenshot path, e.g. "assets/hungry.png"
+  projects: [
+    {
+      title: "Hungry App",
+      type: "Food ordering app",
+      description: "Authentication, product customization, cart, checkout and order management, built with Clean Architecture and BLoC/Cubit.",
+      tech: ["Flutter", "BLoC/Cubit", "Firebase", "Firestore", "GoRouter"],
+      link: "https://github.com/Youssef-Mamdouh-ali/hungry_app",
+      image: ""
+    },
+    {
+      title: "Cleaning POS",
+      type: "Freelance desktop app",
+      description: "Point of sale for a cleaning-products store: products, sales, inventory, and PDF invoices with printing.",
+      tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF"],
+      link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
+      image: ""
+    },
+    {
+      title: "Online Quiz App",
+      type: "Team project",
+      description: "Examination platform with user authentication, exam browsing and timed assessments.",
+      tech: ["Clean Architecture", "Retrofit", "Injectable", "REST API"],
+      link: "https://github.com/Youssef-Mamdouh-ali/exam_app_elevate",
+      image: ""
+    },
+    {
+      title: "News App",
+      type: "News reader",
+      description: "Latest headlines, article search and dark mode, powered by a REST API.",
+      tech: ["Flutter", "MVVM", "REST API"],
+      link: "https://github.com/Youssef-Mamdouh-ali/news_app_mvvm",
+      image: ""
+    }
+  ],
+
+  skills: {
+    "Languages": "Dart, C++, Python",
+    "Frameworks and data": "Flutter, Firebase, Cloud Firestore, REST APIs, Retrofit",
+    "State management": "BLoC, Cubit, Provider",
+    "Architecture": "Clean Architecture, MVVM, Repository Pattern, Dependency Injection",
+    "UI and tools": "GoRouter, Responsive UI, Git, GitHub"
+  },
+
+  education: [
+    "B.Sc. in Computer Science, New Cairo Academy (expected 2027)",
+    "Flutter Development, Route Academy (120 hours, certificate of completion)"
+  ],
+
+  contacts: {
+    "Email": "mailto:yousefmamdouhali012345@gmail.com",
+    "LinkedIn": "https://linkedin.com/in/youssef-mamdouh-ali-03a6a0354",
+    "GitHub": "https://github.com/Youssef-Mamdouh-ali",
+    "YouTube": "https://youtube.com/@MatrixCooding"
+  }
+};

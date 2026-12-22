@@ -1,0 +1,61 @@
+/* 1. Theme: change colors and fonts here */
+:root {
+  --bg: #1a2133;
+  --surface: #222b41;
+  --text: #f3f1ec;
+  --muted: #aab3c8;
+  --accent: #f2c27b;
+  --leaf: #9cc177;
+  --head: "Sora", sans-serif;
+  --body: "Inter", sans-serif;
+}
+
+/* 2. Base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 16px/1.7 var(--body); }
+h1, h2, h3, .brand { font-family: var(--head); line-height: 1.2; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--leaf); outline-offset: 3px; }
+ul { list-style: none; }
+.wrap { width: min(1000px, 100% - 40px); margin-inline: auto; }
+.muted { color: var(--muted); }
+section { padding: 56px 0; }
+h2 { font-size: 1.8rem; margin-bottom: 24px; }
+
+/* 3. Navigation */
+.nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 20px 0; }
+.nav a { text-decoration: none; color: var(--text); }
+.nav nav { display: flex; gap: 20px; }
+
+/* 4. Hero */
+.hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: center; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.role { color: var(--accent); font: 600 1.3rem var(--head); margin: 8px 0 16px; }
+.photo { width: 100%; max-width: 320px; aspect-ratio: 9 / 16; object-fit: cover; justify-self: center;
+  border: 10px solid #0e1320; border-radius: 40px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn { padding: 10px 22px; border: 1px solid var(--accent); border-radius: 8px;
+  background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 500; }
+.btn.ghost { background: transparent; color: var(--accent); }
+
+/* 5. Projects */
+.project { display: flex; gap: 24px; padding: 28px; margin-bottom: 16px;
+  background: var(--surface); border-radius: 16px; }
+.project img { width: 160px; align-self: start; border-radius: 12px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.tags li { color: var(--leaf); border: 1px solid #9cc17755; border-radius: 99px;
+  padding: 2px 12px; font-size: .85rem; }
+
+/* 6. Skills and education */
+#skill-list div { display: grid; grid-template-columns: 220px 1fr; gap: 8px;
+  padding: 14px 0; border-bottom: 1px solid #ffffff1a; }
+dt { font-weight: 500; }
+dd { color: var(--muted); }
+
+/* 7. Mobile */
+@media (max-width: 700px) {
+  .hero, #skill-list div { grid-template-columns: 1fr; }
+  .project { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
