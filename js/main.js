@@ -1,15 +1,23 @@
 // Turns the content in data.js into HTML.
 const fill = (id, html) => (document.getElementById(id).innerHTML = html);
 
+// The first project is shown as the large featured card.
+// Without a screenshot, the panel shows the project's tech as a file list.
+const preview = (p) => p.image
+  ? `<img src="${p.image}" alt="${p.title} screenshot">`
+  : `<ul>${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>`;
+
 const projectCard = (p) => `
   <article class="project">
-    ${p.image ? `<img src="${p.image}" alt="${p.title} screenshot">` : ""}
-    <div>
+    <div class="preview">
+      <div class="bar"><i></i><i></i><i></i><span>${p.link.split("/").pop()}</span></div>
+      ${preview(p)}
+    </div>
+    <div class="info">
+      <p class="type">${p.type}</p>
       <h3>${p.title}</h3>
-      <p class="muted">${p.type}</p>
-      <p>${p.description}</p>
-      <ul class="tags">${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>
-      <a href="${p.link}" target="_blank" rel="noopener">View code on GitHub</a>
+      <p class="muted">${p.description}</p>
+      <a class="btn ghost" href="${p.link}" target="_blank" rel="noopener">View code</a>
     </div>
   </article>`;
 
