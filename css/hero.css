@@ -1,0 +1,31 @@
+/* Header and intro section */
+.nav { margin-top: 0; padding: 24px 0; border: 0; border-radius: 0; background: none;
+  backdrop-filter: none; align-items: center; }
+.brand { font-size: 1.4rem; }
+.brand span { color: var(--accent); }
+
+.intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 32px 0; }
+.intro h1 { margin: 10px 0 16px; font-size: clamp(2.4rem, 4.6vw, 4.2rem); color: var(--accent); }
+.intro #summary { max-width: 52ch; }
+.social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.social a { padding: 4px 16px; border: 1px solid var(--line); border-radius: 99px;
+  color: var(--text); text-decoration: none; font-size: .85rem; }
+.intro .btn { border-radius: 8px; }
+.stats { display: inline-flex; margin-top: 32px; padding: 16px 0; border-radius: 8px; background: var(--surface); }
+.stats li { padding: 0 24px; font-size: .9rem; }
+.stats li + li { border-left: 1px solid var(--line); }
+.stats b { display: block; color: var(--accent); font-size: 1.3rem; }
+
+/* Photo standing inside a circle */
+.portrait { position: relative; display: flex; justify-content: center; align-items: flex-end;
+  width: min(520px, 100%); aspect-ratio: 1 / 1.1; justify-self: center; }
+.portrait::before { content: ""; position: absolute; inset: auto 0 0; aspect-ratio: 1;
+  border-radius: 50%; background: #222; }
+.portrait img { position: relative; width: 88%; height: 100%; object-fit: contain; object-position: bottom;
+  filter: grayscale(1); border-radius: 0 0 50% 50% / 0 0 30% 30%; }
+
+@media (max-width: 900px) {
+  .intro { grid-template-columns: 1fr; }
+  .stats { display: flex; }
+  .stats li { flex: 1; padding: 0 12px; }
+}

@@ -7,33 +7,38 @@
   <meta name="description" content="Portfolio of Youssef Mamdouh Ali, Flutter Developer.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
 </head>
 <body>
-  <header class="wrap nav">
-    <a href="#top" class="brand">Youssef Mamdouh</a>
-    <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-  </header>
-
-  <main class="wrap" id="top">
-    <section class="hero">
+  <div class="wrap" id="top">
+    <header class="nav">
+      <a href="#top" class="brand">Youssef<span>.</span></a>
+      <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+      <a href="#contact" class="btn">Hire me</a>
+    </header>
+    <section class="intro">
       <div>
-        <h1>Your ideas, built into <em>mobile apps</em></h1>
-        <p class="role">Youssef Mamdouh Ali, Flutter Developer</p>
+        <p class="muted">Hi, I am<br>Youssef Mamdouh Ali</p>
+        <h1>Flutter Developer</h1>
         <p id="summary" class="muted"></p>
-        <p class="actions">
-          <a class="btn" href="#projects">View projects</a>
-          <a class="btn ghost" href="#contact">Contact me</a>
+        <p class="social">
+          <a href="https://github.com/Youssef-Mamdouh-ali">GitHub</a>
+          <a href="https://linkedin.com/in/youssef-mamdouh-ali-03a6a0354">LinkedIn</a>
+          <a href="https://youtube.com/@MatrixCooding">YouTube</a>
         </p>
+        <p class="actions">
+          <a class="btn" href="#contact">Hire me</a>
+          <a class="btn ghost" href="assets/Youssef_Mamdouh_CV.pdf" download>Download CV</a>
+        </p>
+        <ul class="stats">
+          <li><b>4</b>Projects</li><li><b>1</b>Freelance project</li><li><b>120</b>Training hours</li>
+        </ul>
       </div>
-      <figure class="editor">
-        <div class="bar"><i></i><i></i><i></i><span>developer.dart</span></div>
-        <div class="shot"><img src="assets/profile.jpg" alt="Youssef Mamdouh Ali"></div>
-<pre><code><b>class</b> Youssef <b>extends</b> FlutterDeveloper {
-  <b>final</b> stack = [<em>'Dart'</em>, <em>'BLoC'</em>, <em>'Firebase'</em>];
-  <b>final</b> focus = <em>'Clean Architecture'</em>;
-}</code></pre>
-      </figure>
+      <div class="portrait"><img src="assets/profile-cutout.webp" alt="Youssef Mamdouh Ali"></div>
     </section>
+  </div>
+
+  <main class="wrap">
 
     <section id="projects"><h2>Projects</h2><div id="project-list"></div></section>
     <section id="skills"><h2>Skills</h2><dl id="skill-list"></dl></section>
