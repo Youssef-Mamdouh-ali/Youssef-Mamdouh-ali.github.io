@@ -1,11 +1,13 @@
 /* 1. Theme: change colors and fonts here */
 :root {
-  --bg: #1a2133;
-  --surface: #222b41;
-  --text: #f3f1ec;
-  --muted: #aab3c8;
-  --accent: #f2c27b;
-  --leaf: #9cc177;
+  --bg: #121212;
+  --surface: #1f2937;
+  --line: #334155;
+  --dim: #64748b;
+  --text: #f1f5f9;
+  --muted: #aebbcd;
+  --accent: #ec4899;
+  --glow: #22d3ee;
   --head: "Sora", sans-serif;
   --body: "Inter", sans-serif;
 }
@@ -16,7 +18,7 @@ html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--text); font: 16px/1.7 var(--body); }
 h1, h2, h3, .brand { font-family: var(--head); line-height: 1.2; }
 a { color: var(--accent); }
-a:focus-visible { outline: 2px solid var(--leaf); outline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--glow); outline-offset: 3px; }
 ul { list-style: none; }
 .wrap { width: min(1000px, 100% - 40px); margin-inline: auto; }
 .muted { color: var(--muted); }
@@ -44,7 +46,7 @@ h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
   background: var(--surface); border-radius: 16px; }
 .project img { width: 160px; align-self: start; border-radius: 12px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
-.tags li { color: var(--leaf); border: 1px solid #9cc17755; border-radius: 99px;
+.tags li { color: var(--glow); border: 1px solid var(--dim); border-radius: 99px;
   padding: 2px 12px; font-size: .85rem; }
 
 /* 6. Skills and education */
@@ -59,3 +61,28 @@ dd { color: var(--muted); }
   .project { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* 8. Neon look: glows, glass and floating cards */
+body { background:
+  radial-gradient(600px at 0 120px, #ec489945, transparent),
+  radial-gradient(650px at 100% 420px, #22d3ee30, transparent), var(--bg); }
+.nav { margin-top: 16px; padding: 12px 24px; border: 1px solid var(--line);
+  border-radius: 99px; background: #1f2937aa; backdrop-filter: blur(10px); }
+h1 em { display: block; color: var(--accent); }
+.role { color: var(--text); }
+.btn { border-radius: 99px; color: var(--bg); box-shadow: 0 0 24px #ec489966; }
+.btn.ghost { border-color: var(--dim); color: var(--text); box-shadow: none; }
+.visual { position: relative; display: grid; justify-items: start; }
+.photo { justify-self: start; max-width: 290px; border-color: var(--surface);
+  box-shadow: -18px 0 60px #ec489988, 18px 0 60px #22d3ee66; }
+.floating { position: absolute; right: 0; top: 18%; display: grid; gap: 14px; }
+.floating li { padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px;
+  background: #1f2937cc; backdrop-filter: blur(10px); font-size: .9rem; }
+.project { border: 1px solid var(--line); background: #1f2937b3; }
+.project:hover { border-color: var(--accent); }
+@media (max-width: 700px) {
+  .nav { border-radius: 20px; }
+  .visual { justify-items: center; }
+  .photo { justify-self: center; max-width: 240px; }
+  .floating { position: static; display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+}
