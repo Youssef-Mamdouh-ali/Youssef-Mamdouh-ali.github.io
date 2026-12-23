@@ -18,7 +18,7 @@ const data = {
       description: "Point of sale for a cleaning-products store: products, sales, inventory, and PDF invoices with printing.",
       tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF"],
       link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
-      image: ""
+      images: ["assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-login.webp", "assets/pos-settings.webp"]   
     },
     {
       title: "Online Quiz App",
