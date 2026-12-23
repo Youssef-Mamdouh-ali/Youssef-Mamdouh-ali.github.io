@@ -1,11 +1,15 @@
 // Turns the content in data.js into HTML.
 const fill = (id, html) => (document.getElementById(id).innerHTML = html);
 
-// The first project is shown as the large featured card.
-// Without a screenshot, the panel shows the project's tech as a file list.
-const preview = (p) => p.image
-  ? `<img src="${p.image}" alt="${p.title} screenshot">`
-  : `<ul>${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>`;
+// Screenshots if the project has them, otherwise its tech as a list.
+const preview = (p) => {
+  const shots = p.images || (p.image ? [p.image] : []);
+  if (!shots.length) return `<ul>${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>`;
+  const thumbs = shots.map((src, i) =>
+    `<button type="button" data-src="${src}" aria-label="Screenshot ${i + 1}"><img src="${src}" alt=""></button>`).join("");
+  return `<img class="main-shot" src="${shots[0]}" alt="${p.title} screenshot">
+    ${shots.length > 1 ? `<div class="thumbs">${thumbs}</div>` : ""}`;
+};
 
 const projectCard = (p) => `
   <article class="project">
@@ -28,3 +32,9 @@ fill("skill-list", Object.entries(data.skills)
 fill("education-list", data.education.map((e) => `<li>${e}</li>`).join(""));
 fill("contact-list", Object.entries(data.contacts)
   .map(([name, url]) => `<a class="btn ghost" href="${url}" target="_blank" rel="noopener">${name}</a>`).join(""));
+
+// Clicking a thumbnail shows it as the large screenshot.
+document.getElementById("project-list").addEventListener("click", (e) => {
+  const thumb = e.target.closest("[data-src]");
+  if (thumb) thumb.closest(".preview").querySelector(".main-shot").src = thumb.dataset.src;
+});
