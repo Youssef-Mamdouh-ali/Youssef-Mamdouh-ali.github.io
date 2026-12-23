@@ -129,3 +129,11 @@ pre em { color: var(--glow); font-style: normal; }
   .hero, #project-list, .project:first-child { grid-template-columns: 1fr; }
   .editor { width: min(440px, 100%); justify-self: center; }
 }
+
+/* 10. Screenshot gallery */
+.preview > .main-shot { height: auto; aspect-ratio: 1400 / 723; }
+.thumbs { display: flex; gap: 8px; padding: 10px; overflow-x: auto; }
+.thumbs button { flex: 0 0 72px; padding: 0; border: 1px solid var(--line);
+  border-radius: 6px; overflow: hidden; background: none; cursor: pointer; }
+.thumbs button:hover, .thumbs button:focus-visible { border-color: var(--accent); }
+.thumbs img { display: block; width: 100%; }
