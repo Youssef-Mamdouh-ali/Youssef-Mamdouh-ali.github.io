@@ -13,12 +13,12 @@ const data = {
       image: ""
     },
     {
-      title: "Cleaning POS",
+      title: "Matrix POS",
       type: "Freelance desktop app",
-      description: "Point of sale for a cleaning-products store: products, sales, inventory, and PDF invoices with printing.",
+      description: "Arabic point of sale for a cleaning-products store: barcode sales, purchases, returns, expenses, profit reports, PDF invoices, and separate manager and cashier PINs.",
       tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF"],
       link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
-      images: ["assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-login.webp", "assets/pos-settings.webp"]   
+      images: ["assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-login.webp", "assets/pos-settings.webp"]
     },
     {
       title: "Online Quiz App",
