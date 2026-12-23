@@ -137,3 +137,7 @@ pre em { color: var(--glow); font-style: normal; }
   border-radius: 6px; overflow: hidden; background: none; cursor: pointer; }
 .thumbs button:hover, .thumbs button:focus-visible { border-color: var(--accent); }
 .thumbs img { display: block; width: 100%; }
+
+.thumbs { overflow: visible; }
+.thumbs button { flex: 1 1 0; min-width: 0; }
+.thumbs img { border-radius: 0; }
