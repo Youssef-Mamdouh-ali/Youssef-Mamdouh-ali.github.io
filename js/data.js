@@ -10,7 +10,7 @@ const data = {
       description: "Arabic point of sale for a cleaning-products store: barcode sales, purchases, returns, expenses, profit reports, PDF invoices, and separate manager and cashier PINs.",
       tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF" , "Scanner"],
       link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
-      images: ["assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-login.webp", "assets/pos-settings.webp"]
+      images: [ "assets/pos-login.webp", "assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-settings.webp"]
     },
     {
       title: "Hungry App",
