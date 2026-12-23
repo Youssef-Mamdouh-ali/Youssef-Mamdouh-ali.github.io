@@ -2,8 +2,16 @@
 const data = {
   summary: "Computer Science student building mobile apps with Flutter and Dart. I use BLoC/Cubit, Clean Architecture, MVVM, Firebase and REST APIs to write code that is easy to maintain and grow.",
 
-  // image: optional screenshot path, e.g. "assets/hungry.png"
+  // The first project is the large card.
   projects: [
+    {
+      title: "Matrix POS",
+      type: "Freelance desktop app",
+      description: "Arabic point of sale for a cleaning-products store: barcode sales, purchases, returns, expenses, profit reports, PDF invoices, and separate manager and cashier PINs.",
+      tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF" , "Scanner"],
+      link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
+      images: ["assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-login.webp", "assets/pos-settings.webp"]
+    },
     {
       title: "Hungry App",
       type: "Food ordering app",
@@ -11,14 +19,6 @@ const data = {
       tech: ["Flutter", "BLoC/Cubit", "Firebase", "Firestore", "GoRouter"],
       link: "https://github.com/Youssef-Mamdouh-ali/hungry_app",
       image: ""
-    },
-    {
-      title: "Matrix POS",
-      type: "Freelance desktop app",
-      description: "Arabic point of sale for a cleaning-products store: barcode sales, purchases, returns, expenses, profit reports, PDF invoices, and separate manager and cashier PINs.",
-      tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF"],
-      link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
-      images: ["assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-login.webp", "assets/pos-settings.webp"]
     },
     {
       title: "Online Quiz App",
