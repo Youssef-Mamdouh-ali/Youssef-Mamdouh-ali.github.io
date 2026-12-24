@@ -35,7 +35,7 @@ const data = {
     },
     {
       title: "Al-Jaafari Price List",
-      type: "Arabic web app",
+      type: "Freelance web app",
       description: "Mobile-first price list for plumbing and drainage products, updated from Google Sheets, with Arabic search, discount calculation and offline support.",
       tech: ["HTML", "CSS", "JavaScript", "Google Sheets", "Service Worker"],
       link: "https://github.com/Youssef-Mamdouh-ali/jaafari-prices",
