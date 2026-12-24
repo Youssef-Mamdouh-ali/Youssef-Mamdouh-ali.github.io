@@ -2,7 +2,8 @@
 const data = {
   summary: "Computer Science student building mobile apps with Flutter and Dart. I use BLoC/Cubit, Clean Architecture, MVVM, Firebase and REST APIs to write code that is easy to maintain and grow.",
 
-  // The first project is the large card.
+  // To add a project: put its screenshots in assets/projects/<folder>/,
+  // then copy one block below and edit it. The list and the counters update themselves.
   projects: [
     {
       title: "Matrix POS",
@@ -10,7 +11,8 @@ const data = {
       description: "Arabic point of sale for a cleaning-products store: barcode sales, purchases, returns, expenses, profit reports, PDF invoices, and separate manager and cashier PINs.",
       tech: ["Flutter Desktop", "MVVM", "SQLite", "PDF" , "Scanner"],
       link: "https://github.com/Youssef-Mamdouh-ali/cleaning_pos",
-      images: [ "assets/pos-login.webp", "assets/pos-sales.webp", "assets/pos-stats.webp", "assets/pos-invoices.webp", "assets/pos-settings.webp"]
+      folder: "matrix-pos",
+      images: ["login.webp", "sales.webp", "stats.webp", "invoices.webp", "settings.webp"]
     },
     {
       title: "Hungry App",
@@ -18,7 +20,8 @@ const data = {
       description: "Authentication, product customization, cart, checkout and order management, built with Clean Architecture and BLoC/Cubit.",
       tech: ["Flutter", "BLoC/Cubit", "Firebase", "Firestore", "GoRouter"],
       link: "https://github.com/Youssef-Mamdouh-ali/hungry_app",
-      image: ""
+      folder: "hungry-app",
+      images: []
     },
     {
       title: "Online Quiz App",
@@ -27,7 +30,19 @@ const data = {
       tech: ["Clean Architecture", "Retrofit", "Injectable", "REST API"],
       link: "https://github.com/Youssef-Mamdouh-ali/exam_app_elevate",
       mobile: true,
-      images: ["assets/quiz-explore.webp", "assets/quiz-question.webp", "assets/quiz-score.webp", "assets/quiz-login.webp"]
+      folder: "quiz-app",
+      images: ["explore.webp", "question.webp", "score.webp", "login.webp"]
+    },
+    {
+      title: "Al-Jaafari Price List",
+      type: "Arabic web app",
+      description: "Mobile-first price list for plumbing and drainage products, updated from Google Sheets, with Arabic search, discount calculation and offline support.",
+      tech: ["HTML", "CSS", "JavaScript", "Google Sheets", "Service Worker"],
+      link: "https://github.com/Youssef-Mamdouh-ali/jaafari-prices",
+      demo: "https://youssef-mamdouh-ali.github.io/jaafari-prices/",
+      mobile: true,
+      folder: "jaafari-prices",
+      images: ["home.webp", "products.webp", "discount.webp"]
     },
     {
       title: "News App",
@@ -35,7 +50,8 @@ const data = {
       description: "Latest headlines, article search and dark mode, powered by a REST API.",
       tech: ["Flutter", "MVVM", "REST API"],
       link: "https://github.com/Youssef-Mamdouh-ali/news_app_mvvm",
-      image: ""
+      folder: "news-app",
+      images: []
     }
   ],
 

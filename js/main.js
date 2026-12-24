@@ -3,7 +3,7 @@ const fill = (id, html) => (document.getElementById(id).innerHTML = html);
 
 // Screenshots if the project has them, otherwise its tech as a list.
 const preview = (p) => {
-  const shots = p.images || (p.image ? [p.image] : []);
+  const shots = (p.images || []).map((file) => `assets/projects/${p.folder}/${file}`);
   if (!shots.length) return `<ul>${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>`;
   const thumbs = shots.map((src, i) =>
     `<button type="button" data-src="${src}" aria-label="Screenshot ${i + 1}"><img src="${src}" alt=""></button>`).join("");
@@ -21,12 +21,18 @@ const projectCard = (p) => `
       <p class="type">${p.type}</p>
       <h3>${p.title}</h3>
       <p class="muted">${p.description}</p>
-      <a class="btn ghost" href="${p.link}" target="_blank" rel="noopener">View code</a>
+      <div class="links">
+        ${p.demo ? `<a class="btn" href="${p.demo}" target="_blank" rel="noopener">Live demo</a>` : ""}
+        <a class="btn ghost" href="${p.link}" target="_blank" rel="noopener">View code</a>
+      </div>
     </div>
   </article>`;
 
 document.getElementById("summary").textContent = data.summary;
 fill("project-list", data.projects.map(projectCard).join(""));
+document.getElementById("project-count").textContent = data.projects.length;
+document.getElementById("freelance-count").textContent =
+  data.projects.filter((p) => p.type.startsWith("Freelance")).length;
 fill("skill-list", Object.entries(data.skills)
   .map(([name, list]) => `<div><dt>${name}</dt><dd>${list}</dd></div>`).join(""));
 fill("education-list", data.education.map((e) => `<li>${e}</li>`).join(""));
