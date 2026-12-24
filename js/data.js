@@ -15,6 +15,17 @@ const data = {
       images: ["login.webp", "sales.webp", "stats.webp", "invoices.webp", "settings.webp"]
     },
     {
+      title: "Al-Jaafari Price List",
+      type: "Freelance web app",
+      description: "Mobile-first price list for plumbing and drainage products, updated from Google Sheets, with Arabic search, discount calculation and offline support.",
+      tech: ["HTML", "CSS", "JavaScript", "Google Sheets", "Service Worker"],
+      link: "https://github.com/Youssef-Mamdouh-ali/jaafari-prices",
+      demo: "https://youssef-mamdouh-ali.github.io/jaafari-prices/",
+      mobile: true,
+      folder: "jaafari-prices",
+      images: ["home.webp", "products.webp", "discount.webp"]
+    },
+    {
       title: "Hungry App",
       type: "Food ordering app",
       description: "Authentication, product customization, cart, checkout and order management, built with Clean Architecture and BLoC/Cubit.",
@@ -32,17 +43,6 @@ const data = {
       mobile: true,
       folder: "quiz-app",
       images: ["explore.webp", "question.webp", "score.webp", "login.webp"]
-    },
-    {
-      title: "Al-Jaafari Price List",
-      type: "Freelance web app",
-      description: "Mobile-first price list for plumbing and drainage products, updated from Google Sheets, with Arabic search, discount calculation and offline support.",
-      tech: ["HTML", "CSS", "JavaScript", "Google Sheets", "Service Worker"],
-      link: "https://github.com/Youssef-Mamdouh-ali/jaafari-prices",
-      demo: "https://youssef-mamdouh-ali.github.io/jaafari-prices/",
-      mobile: true,
-      folder: "jaafari-prices",
-      images: ["home.webp", "products.webp", "discount.webp"]
     },
     {
       title: "News App",
