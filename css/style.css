@@ -141,3 +141,24 @@ pre em { color: var(--glow); font-style: normal; }
 .thumbs { overflow: visible; }
 .thumbs button { flex: 1 1 0; min-width: 0; }
 .thumbs img { border-radius: 0; }
+
+/* Phone screenshots (projects with mobile: true) */
+.preview.mobile > .main-shot { aspect-ratio: auto; height: 360px; margin-top: 12px; }
+.mobile .thumbs { justify-content: center; }
+.mobile .thumbs button { flex: 0 0 44px; }
+
+/* Full-size screenshot viewer */
+.main-shot { cursor: zoom-in; }
+#lightbox { margin: auto; padding: 0; border: 0; background: none; max-width: 95vw; max-height: 92vh; overflow: hidden; cursor: zoom-out; }
+#lightbox::backdrop { background: #000000e6; }
+#lightbox img { display: block; max-width: 95vw; max-height: 92vh; }
+#lightbox button { position: fixed; top: 12px; right: 16px; border: 0; background: none;
+  color: var(--text); font-size: 2rem; cursor: pointer; }
+
+/* Small screens */
+@media (max-width: 700px) {
+  .nav > .btn { display: none; }
+}
+@media (max-width: 900px) {
+  .project:first-child .info { padding: 24px; }
+}

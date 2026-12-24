@@ -26,7 +26,8 @@ const data = {
       description: "Examination platform with user authentication, exam browsing and timed assessments.",
       tech: ["Clean Architecture", "Retrofit", "Injectable", "REST API"],
       link: "https://github.com/Youssef-Mamdouh-ali/exam_app_elevate",
-      image: ""
+      mobile: true,
+      images: ["assets/quiz-explore.webp", "assets/quiz-question.webp", "assets/quiz-score.webp", "assets/quiz-login.webp"]
     },
     {
       title: "News App",

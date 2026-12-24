@@ -13,7 +13,7 @@ const preview = (p) => {
 
 const projectCard = (p) => `
   <article class="project">
-    <div class="preview">
+    <div class="preview${p.mobile ? " mobile" : ""}">
       <div class="bar"><i></i><i></i><i></i><span>${p.link.split("/").pop()}</span></div>
       ${preview(p)}
     </div>
@@ -38,3 +38,14 @@ document.getElementById("project-list").addEventListener("click", (e) => {
   const thumb = e.target.closest("[data-src]");
   if (thumb) thumb.closest(".preview").querySelector(".main-shot").src = thumb.dataset.src;
 });
+
+// Clicking the large screenshot opens it full size; clicking anywhere closes it.
+const lightbox = document.getElementById("lightbox");
+document.getElementById("project-list").addEventListener("click", (e) => {
+  if (!e.target.matches(".main-shot")) return;
+  const img = lightbox.querySelector("img");
+  img.src = e.target.src;
+  img.alt = e.target.alt;
+  lightbox.showModal();
+});
+lightbox.addEventListener("click", () => lightbox.close());
