@@ -25,16 +25,7 @@ const data = {
       folder: "jaafari-prices",
       images: ["home.webp", "products.webp", "discount.webp"]
     },
-    {
-      title: "Hungry App",
-      type: "Food ordering app",
-      description: "Authentication, product customization, cart, checkout and order management, built with Clean Architecture and BLoC/Cubit.",
-      tech: ["Flutter", "BLoC/Cubit", "Firebase", "Firestore", "GoRouter"],
-      link: "https://github.com/Youssef-Mamdouh-ali/hungry_app",
-      folder: "hungry-app",
-      images: []
-    },
-    {
+        {
       title: "Online Quiz App",
       type: "Team project",
       description: "Examination platform with user authentication, exam browsing and timed assessments.",
@@ -43,6 +34,15 @@ const data = {
       mobile: true,
       folder: "quiz-app",
       images: ["explore.webp", "question.webp", "score.webp", "login.webp"]
+    },
+    {
+      title: "Hungry App",
+      type: "Food ordering app",
+      description: "Authentication, product customization, cart, checkout and order management, built with Clean Architecture and BLoC/Cubit.",
+      tech: ["Flutter", "BLoC/Cubit", "Firebase", "Firestore", "GoRouter"],
+      link: "https://github.com/Youssef-Mamdouh-ali/hungry_app",
+      folder: "hungry-app",
+      images: []
     },
     {
       title: "News App",
